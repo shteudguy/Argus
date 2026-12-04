@@ -51,4 +51,4 @@ foreach ($zoom in 100,150) {
 }
 ```
 
-Tested executable SHA-256 `684ef0ba81786c1409a8296268df31edf4204bbef2ddba158e6fe69c97ae0e6f`.
+Tested executable SHA-256 `4f671c90b729e6e6783590ae416799b1b9c7d6cb73670426952af32977de6568`.

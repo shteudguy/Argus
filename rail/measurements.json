@@ -1,7 +1,7 @@
 {
   "baselineSource": "a1fa6a31648da395c870245f5513481980155b21",
   "baselineExecutable": "0614846c32a8d54ef98ab9bf809693c333fd8af46c5a955e4e3a8ddae8b24e10",
-  "candidateExecutable": "684ef0ba81786c1409a8296268df31edf4204bbef2ddba158e6fe69c97ae0e6f",
+  "candidateExecutable": "4f671c90b729e6e6783590ae416799b1b9c7d6cb73670426952af32977de6568",
   "fixture": "23046b2a2508d09b874fde97c679f6dd896ef445a60ddf5e6577173341eacfbe",
   "language": "en",
   "theme": "dark",
@@ -106,8 +106,8 @@
     ],
     "zoomPercent": 150,
     "windowDpi": 192,
-    "sampleCount": 188,
-    "fps": 21.93,
+    "sampleCount": 167,
+    "fps": 17.25,
     "headerReferenceLogical": [
       13.0,
       91.0,
@@ -132,8 +132,8 @@
       1210.0
     ]
   },
-  "candidateSource": "5b0f468552a55b040048c6ad5d6eee5b1715c2fb",
-  "publishedNativeEquivalent": "4ebb7ed8614b08dc5409bf81b209bc3a4aefb393",
+  "candidateSource": "01c569c57d5d4f8824654d0002f42871f5bf12e6",
+  "publishedHead": "01c569c57d5d4f8824654d0002f42871f5bf12e6",
   "earlierPrControl": {
     "source": "1be46cc4ecc1bdba1627a8fe707d8c547f217f43",
     "reviewedHead": "5c6cfd07a272a6bcfa853ea0887a8fb0fb5f6fcf",
@@ -180,12 +180,12 @@
     "baseline-expanded.png": "0c21fd038a246075a8165784ae74984a87e09efded2a8e6962c510d33d012464",
     "candidate-collapsed.png": "8034fc9df986ca0424a22e95607d321937b018466671dea45e8981baa362b1d2",
     "candidate-expanded.png": "7ab70c95d990d63784e6187873ebb4bf9a626982ab70439ffc1d368751ef27cb",
-    "compare.png": "59636d427a900d9a03144c4fa1754ec9a3c3037d12a73fbe4eb16d917efc1a09",
+    "compare.png": "11c7294888dc86f318196682e3a8e9234c400c993029adf2f6cb7493fcc29db6",
     "old-collapsed.png": "20f801f97d6caaba1bf39310af3dcbafcfa92c540cf7ed218070e6ebbfa16828",
     "old-expanded.png": "e32b97023b928440a6c713f5f37579736f9ac23f95c89245f1151bf4e70a2627",
     "old-resize.mp4": "42c3da7e6367aa538719424eda87c474fdedfcbc7e21caa3a786d7199a2e223e",
     "old-toolbar-switch.png": "be0950769361a39a17c136c0d30ae10730f9eba9df2e93bea9af14fdd295def6",
-    "resize.mp4": "43e74556c5289134971e4d7959dd2947400e9c29c74b413fc99b043d2c7e3105",
+    "resize.mp4": "22d1a08d93f563d1a5aaaa8235a998cae37cf09631e8d026dfdc48fb93d89080",
     "short-collapsed.png": "364f2fd4df1a00e965092a6f0b7ce6ac7d98b61ffd384f4df26ae29c1c33d159",
     "short-expanded.png": "a8b3229ff377879f540fbf55bc66fe759c7ddb2e79023335e9474a1953db1165"
   }

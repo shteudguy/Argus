@@ -17,10 +17,10 @@ The width is the number of consecutive native screenshot pixels in the selected 
 
 [Native resize video](resize.mp4). English, dark, 150% interface zoom. The client height stays at 312 logical pixels. The right edge moves through widths 1040 → 1210 → 1040 logical pixels. The driver reproduces the repository window probe's native sizing-loop sequence on an isolated HWND. It sends WM_ENTERSIZEMOVE, sizes the right edge, then sends WM_EXITSIZEMOVE. No physical mouse was used.
 
-Every one of the 188 sampled native frames showed two action buttons. The table header stayed within 0 physical pixels of its starting height. Sampling averaged 21.93 fps and covered 83 distinct client widths. The MP4 uses a fixed canvas and preserves the moving window edge.
+Every one of the 167 sampled native frames showed two action buttons. The table header stayed within 0 physical pixels of its starting height. Sampling averaged 17.25 fps and covered 83 distinct client widths. The MP4 uses a fixed canvas and preserves the moving window edge.
 
 ## Earlier PR build
 
 [Visual comparison](compare.png). The earlier build was compiled from `1be46cc4`. The native layout and vitals sources are byte-identical to the reviewed head `5c6cfd07`. Both normal-height selected entries were 10 logical pixels narrower. In [the earlier recording](old-resize.mp4), 37 of 163 sampled frames showed extra process controls. The revised recording displayed two in every sampled frame. [Two frames from the earlier build](old-toolbar-switch.png).
 
-The binary under test was built at `5b0f4685`. The published head `4ebb7ed8` differs only under `website/`. Native sources are identical.
+The binary under test was built at `01c569c5`. This is the published pull request head.
