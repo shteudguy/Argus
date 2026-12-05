@@ -1,6 +1,6 @@
 # Compact Performance device picker
 
-Baseline commit `af3cf7c2` and revised commit `b523c249` were each built with the website production build. The exported website demo runs in Chromium with the English UI, light theme, 100% interface zoom, and device scale factor 1. Its frame is 309 × 480 CSS pixels within the 1920 × 1080 full desktop preview. The data are the demo's built-in fixtures.
+Baseline commit `af3cf7c2` and revised commit `b523c249` were each built with the website production build. The exported website demo runs in Chromium with the English UI, dark theme, 100% interface zoom, and device scale factor 1. Its frame is 309 × 480 CSS pixels within the 1920 × 1080 full desktop preview. The data are the demo's built-in fixtures.
 
 ## Root menu bounds
 
